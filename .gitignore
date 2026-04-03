@@ -1,0 +1,7 @@
+aws/
+awscliv2.zip
+data/
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.env
